@@ -106,7 +106,7 @@ export default function Home() {
 <header className="header">
   <a href="#home" className="brand">
     <Image
-      src="/images/Logo.png"
+      src="/images/Logo1.png"
       alt="ANNA FOUNDATIONS logo"
       width={60}
       height={60}
